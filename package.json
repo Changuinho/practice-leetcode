@@ -1,0 +1,23 @@
+{
+  "name": "leetcode-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interview problems with a small example-based test runner",
+  "scripts": {
+    "test": "node test/run.js",
+    "prepare": "husky",
+    "commit": "cz"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "commitizen": "^5.0.1",
+    "cz-conventional-changelog": "^4.0.0",
+    "husky": "^9.1.7"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
+  }
+}
